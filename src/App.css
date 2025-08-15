@@ -4,3 +4,20 @@
   padding: 2rem;
   text-align: center;
 }
+
+button {
+  cursor: pointer;
+}
+
+.stroking-text {
+  color: #364153;
+  text-shadow:
+    2px 0 #fff,
+    -2px 0 #fff,
+    0 2px #fff,
+    0 -2px #fff,
+    1px 1px #fff,
+    -1px -1px #fff,
+    1px -1px #fff,
+    -1px 1px #fff;
+}
